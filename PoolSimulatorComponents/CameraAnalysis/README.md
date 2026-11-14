@@ -6,10 +6,10 @@ This document describes all Python components of the **ARPool_Magistrska** proje
 
 ## 1. Installation and Setup
 
-- **Python:** version **3.12**
+- **Python:** version **3.14**. On Windows create a new environment with `py -3.14 -m venv .venv`.
 - **Dependencies:** install with
   ```bash
-  pip install -r PoolSimulatorComponents/CameraAnalysis/requirements.txt
+  .venv/Scripts/python.exe -m pip install -r PoolSimulatorComponents/CameraAnalysis/requirements.txt
   ```
   Typical packages include:
   - `opencv-python`
@@ -21,6 +21,13 @@ This document describes all Python components of the **ARPool_Magistrska** proje
 - **External Tools:**
   - **ADB (Android Debug Bridge):** Required for USB port forwarding. Install Android Platform Tools, enable Developer Mode + USB debugging on Quest.
   - **DroidCam:** App + PC client to use phone camera as input.
+
+- **Device-free smoke tests** (run from the repository root)
+
+  ```powershell
+  py -3.14 -m compileall -q PoolSimulatorComponents/CameraAnalysis
+  py -3.14 -m unittest discover -s PoolSimulatorComponents/CameraAnalysis/tests -v
+  ```
 
 - **ADB Setup:**
   ```bash

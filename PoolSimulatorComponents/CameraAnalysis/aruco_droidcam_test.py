@@ -15,8 +15,8 @@ Placement:
   - calibration.py
 - Run it from that folder so the existing relative imports and Configuration path work.
 
-Python 3.12 dependencies:
-- opencv-contrib-python is required for cv2.aruco.
+Python 3.14 dependencies:
+- Use the OpenCV version in requirements.txt for cv2.aruco.
 - The plain opencv-python package may not include the aruco module.
 
 Example:
@@ -78,7 +78,7 @@ class MarkerObservation:
 def create_aruco_detector(dictionary_name: str):
     if not hasattr(cv2, "aruco"):
         raise RuntimeError(
-            "cv2.aruco is not available. Install opencv-contrib-python, not only opencv-python."
+            "cv2.aruco is not available. Install the OpenCV version in requirements.txt."
         )
 
     if dictionary_name not in SUPPORTED_ARUCO_DICTIONARIES:

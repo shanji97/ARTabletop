@@ -1,6 +1,6 @@
 # Core
-numpy==2.2.6
-opencv-python
+numpy==2.3.3
+opencv-python==4.13.0.90
 ultralytics
 PyYAML
 imageio
@@ -8,7 +8,6 @@ ffmpeg-python
 requests
 pandas
 pyarrow
-opencv-contrib-python 
 
 # Tracking (pure-Python)
 scipy

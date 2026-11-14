@@ -29,10 +29,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2dc886499c26824283350fa532d087d, type: 3}
   m_Name: XRGeneralSettingsPerBuildTarget
   m_EditorClassIdentifier: 
-  Keys: 0700000001000000
-  Values:
-  - {fileID: 2539570487946975167}
-  - {fileID: 8465545399098056351}
+  Keys: 
+  Values: []
+  m_SettingsPerBuildTarget:
+  - buildTarget: 7
+    settings: {fileID: 2539570487946975167}
+  - buildTarget: 1
+    settings: {fileID: 8465545399098056351}
 --- !u!114 &2539570487946975167
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -45,7 +48,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d236b7d11115f2143951f1e14045df39, type: 3}
   m_Name: Android Settings
   m_EditorClassIdentifier: 
-  m_LoaderManagerInstance: {fileID: -6637287167004173932}
+  m_Manager: {fileID: -6637287167004173932}
   m_InitManagerOnStart: 1
 --- !u!114 &8096892531064438493
 MonoBehaviour:
@@ -76,5 +79,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d236b7d11115f2143951f1e14045df39, type: 3}
   m_Name: Standalone Settings
   m_EditorClassIdentifier: 
-  m_LoaderManagerInstance: {fileID: 8096892531064438493}
+  m_Manager: {fileID: 8096892531064438493}
   m_InitManagerOnStart: 1

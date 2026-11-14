@@ -1,0 +1,26 @@
+name: Python checks
+
+on:
+  push:
+    paths:
+      - 'PoolSimulatorComponents/CameraAnalysis/**'
+      - '.github/workflows/python-checks.yml'
+  pull_request:
+    paths:
+      - 'PoolSimulatorComponents/CameraAnalysis/**'
+      - '.github/workflows/python-checks.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  camera-analysis:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - run: python -m compileall -q PoolSimulatorComponents/CameraAnalysis
+      - run: python -m unittest discover -s PoolSimulatorComponents/CameraAnalysis/tests -v
