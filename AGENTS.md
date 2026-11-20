@@ -16,6 +16,7 @@
 
 ## Context and model
 
+- Find shared project conversations in [docs/shared-chats.txt](docs/shared-chats.txt). Consult relevant chats when needed and distinguish their reported context from verified project evidence.
 - Start with targeted searches and relevant excerpts. Load architecture, skill bodies, handoffs and logs only as needed. Report paths, test results and blockers concisely. Avoid reprinting source, repeated summaries and full logs.
 - Use a smaller available model and low reasoning for routine, reversible work. Escalate for difficult diagnosis, cross-runtime or protocol changes, and thesis methodology. Switch only at a useful checkpoint if the client supports it.
 - Before compacting or switching models, preserve decisions, constraints, branch/base SHA, touched paths, verified tests, blockers and the next action. Keep exact evidence in source files or logs. Use chat compaction for conversation context and reopen exact excerpts when needed.
