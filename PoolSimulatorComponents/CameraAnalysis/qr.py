@@ -16,7 +16,7 @@ This matches the physical footprint of the generated ArUco markers:
 Designed for A4 printing at 100% scale.
 Print with scaling disabled: use "Actual size" / "100%", not "Fit to page".
 
-Python 3.12
+Python 3.14
 pip install qrcode[pil] reportlab pillow
 """
 

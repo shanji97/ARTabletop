@@ -9,8 +9,8 @@ Each page contains ONE ArUco marker:
 Designed for A4 printing at 100% scale.
 Print with scaling disabled: use "Actual size" / "100%", not "Fit to page".
 
-Python 3.12
-pip install opencv-contrib-python reportlab pillow numpy
+Python 3.14
+pip install opencv-python reportlab pillow numpy
 """
 
 from dataclasses import dataclass
@@ -88,7 +88,7 @@ def mm_to_px(mm_value: float, dpi: int) -> int:
 def get_aruco_dictionary(dictionary_name: str):
     if not hasattr(cv2, "aruco"):
         raise RuntimeError(
-            "cv2.aruco is not available. Install opencv-contrib-python, not plain opencv-python."
+            "cv2.aruco is not available. Install the OpenCV version in requirements.txt."
         )
 
     if not hasattr(cv2.aruco, dictionary_name):
