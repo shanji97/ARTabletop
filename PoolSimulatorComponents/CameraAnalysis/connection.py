@@ -68,10 +68,9 @@ class UsbTcpSender:
         self._close_quiet_unlocked()
 
         try:
-            s = self._create_socket()
-            s.connect((self.host, self.port))
-            s.settimeout(self.send_timeout_s)
-            self._sock = s
+            self._sock = self._create_socket()
+            self._sock.connect((self.host, self.port))
+            self._sock.settimeout(self.send_timeout_s)
             print(f"[USB] Connected {self.host}:{self.port}")
             return True
         except Exception as e:
