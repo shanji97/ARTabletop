@@ -28,6 +28,7 @@ The legacy PC/Python pipeline owns capture, detection, calibration and reconstru
 | Path | Purpose |
 | --- | --- |
 | `PoolSimulatorComponents/PTS_2/` | Unity project. Verify the editor in `ProjectSettings/ProjectVersion.txt` and dependencies in `Packages/manifest.json` and `Packages/packages-lock.json`. |
+| `archive/eight-ball/` | Frozen legacy baseline, restoration check, dependency inventory and archived sender demo. Active mixed Python/Unity code is retained pending shared model review and Unity validation. |
 | `PoolSimulatorComponents/CameraAnalysis/` | Pool CV, calibration, networking and logging. |
 | `PoolSimulatorComponents/Configuration/` | Local device, network and environment configuration. Keep private values out of reports and patches. |
 | `PoolSimulatorComponents/Scripts/` | Windows helpers, including `adb_usb_forward.bat`. |

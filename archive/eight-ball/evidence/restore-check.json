@@ -1,0 +1,10 @@
+{
+  "archive_commit": "f0db7a3f381934a64becbf52e364b2ece0a89319",
+  "restored_source_and_config_files": 221,
+  "restored_bytes": 983040,
+  "moved_source_blobs_match": true,
+  "unity_tree_unchanged": true,
+  "wire_formatter_unchanged": true,
+  "unity_editor_compilation": "not_run_no_pipeline_connection",
+  "excluded_from_restore_probe": "Assets outside Scripts, datasets, local/ignored files; full tracked tree remains on tag"
+}

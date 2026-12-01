@@ -1,0 +1,11 @@
+{
+  "base": "f0db7a3f381934a64becbf52e364b2ece0a89319",
+  "python_modules": 21,
+  "unity_scripts": 71,
+  "unity_scenes": 7,
+  "unity_prefabs": 19,
+  "unity_assemblies": 8,
+  "duplicate_local_guids": {},
+  "demo_importers": "",
+  "review_scope": "AST imports; lexical C# type references; serialized local GUID references. Reflection, dynamic imports, package GUIDs and Editor integration require manual review."
+}

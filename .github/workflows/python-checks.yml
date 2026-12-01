@@ -4,10 +4,12 @@ on:
   push:
     paths:
       - 'PoolSimulatorComponents/CameraAnalysis/**'
+      - 'archive/eight-ball/**'
       - '.github/workflows/python-checks.yml'
   pull_request:
     paths:
       - 'PoolSimulatorComponents/CameraAnalysis/**'
+      - 'archive/eight-ball/**'
       - '.github/workflows/python-checks.yml'
   workflow_dispatch:
 
@@ -23,4 +25,5 @@ jobs:
         with:
           python-version: '3.14'
       - run: python -m compileall -q PoolSimulatorComponents/CameraAnalysis
+      - run: python -m compileall -q archive/eight-ball
       - run: python -m unittest discover -s PoolSimulatorComponents/CameraAnalysis/tests -v
