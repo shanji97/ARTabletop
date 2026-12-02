@@ -1,0 +1,24 @@
+{
+  "fixture": {
+    "payload": "p 0.0000000,1.0000000;2.0000000,1.0000000;1.0000000,0.0000000;1.0000000,1.0000000;0.0000000,0.0000000;2.0000000,0.0000000\nb 1.0000000,0.5000000,so,0.9000000\n",
+    "empty_ball_line": ""
+  },
+  "actual": {
+    "receiver_records": 2,
+    "split_snapshot_frame_valid": false,
+    "split_snapshot_rendered": 0,
+    "empty_snapshot_rendered": 1,
+    "missing_coordinate_records": 1,
+    "missing_coordinate_x": 0,
+    "reader_survived_stop": true
+  },
+  "failed_connect_close_calls": 1,
+  "checks": {
+    "frame_survives_separate_records": false,
+    "empty_snapshot_clears_previous_objects": false,
+    "missing_coordinates_rejected": false,
+    "stop_terminates_receiver_thread": false,
+    "failed_connect_closes_socket": true,
+    "empty_board_has_wire_record": false
+  }
+}

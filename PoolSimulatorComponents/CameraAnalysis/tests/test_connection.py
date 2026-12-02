@@ -10,6 +10,18 @@ from connection import UsbTcpSender
 
 class UsbTcpSenderTests(unittest.TestCase):
     @patch("connection.socket.socket")
+    def test_failed_connect_closes_socket_and_close_is_idempotent(self, socket_factory):
+        sock = socket_factory.return_value
+        sock.connect.side_effect = ConnectionRefusedError("device-free regression")
+        sender = UsbTcpSender(auto_reconnect=False)
+        self.addCleanup(sender.close)
+
+        self.assertFalse(sender.connect())
+        sock.close.assert_called_once()
+        sender.close()
+        sock.close.assert_called_once()
+
+    @patch("connection.socket.socket")
     def test_offline_sender_never_opens_a_socket(self, socket_factory):
         sender = UsbTcpSender(is_offline_run=True)
         self.assertTrue(sender.connect())

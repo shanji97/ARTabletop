@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "issue": 121,
+  "base_commit": "f0db7a3f381934a64becbf52e364b2ece0a89319",
+  "archive_tag": "archive/eight-ball-before-121",
+  "status": "partial_cleanup_for_manual_review",
+  "moves": [
+    {
+      "from": "PoolSimulatorComponents/CameraAnalysis/testing.py",
+      "to": "archive/eight-ball/python/testing.py",
+      "base_git_blob": "8b64cecc5c375ab7ba1130fe3d293be059a2159b",
+      "normalized_sha256": "ffff710245024c8299a035b84d9aa3d25f2098f20a59c82fd7b64cc487dc7d0c",
+      "reason": "Standalone billiards sender demo and issue-83 fixture; no AST importers found. Source unchanged."
+    }
+  ],
+  "retained": {
+    "python": "Mixed runtime, BallType/aggregator, formatter, capture, calibration, configuration and reusable utilities remain at original paths.",
+    "unity": "Complete Unity project remains unchanged pending Editor compilation and shared domain-model review.",
+    "wire_contract": "No changes to framing, payload fields, units, tokens or their semantics."
+  },
+  "excluded": "Uncommitted local variants, ignored files, environments, Library, weights, secrets and datasets are not copied."
+}

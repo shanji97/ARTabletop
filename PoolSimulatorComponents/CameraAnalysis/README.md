@@ -1,5 +1,13 @@
 # ARPool Python Module – Full Developer Guide
 
+> Legacy eight-ball runtime, retained while shared components are reviewed for Harmonies.
+> The standalone `testing.py` sender demo is now in
+> [`archive/eight-ball`](../../archive/eight-ball/README.md).
+> List it safely from the repository root with
+> `py -3.14 archive/eight-ball/demo.py --list`.
+> The guide below contains historical API/protocol descriptions; the current
+> `formatters.py`, `connection.py` and matching Unity receiver are authoritative.
+
 This document describes all Python components of the **ARPool_Magistrska** project. It covers installation, file responsibilities, data formats, running instructions, troubleshooting, and planned future work.
 
 ---
